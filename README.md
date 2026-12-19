@@ -1,81 +1,60 @@
-<div align="center">
+<a href="https://gzw-data.dev"><img src="assets/banner.svg" alt="ZoniBoy00: game tools, Discord bots and self-hosted infrastructure" width="100%"></a>
 
-<h1 align="center"><img src="https://api.iconify.design/simple-icons:github.svg?color=%23BD93F9" width="26" alt="" /> Hi, I'm ZoniBoy00</h1>
+<p align="center">
+  <a href="https://gzw-data.dev"><img alt="gzw-data.dev" src="https://img.shields.io/badge/gzw--data.dev-0C0C0D?style=for-the-badge&logo=vercel&logoColor=BD93F9"></a>
+  <a href="https://github.com/ZoniBoy00?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/repositories-57-BD93F9?style=for-the-badge&labelColor=0C0C0D&logo=github&logoColor=white"></a>
+  <a href="https://buymeacoffee.com/zoniboy00"><img alt="Buy me a coffee" src="https://img.shields.io/badge/buy_me_a_coffee-BD93F9?style=for-the-badge&labelColor=0C0C0D&logo=buymeacoffee&logoColor=white"></a>
+</p>
 
-### Building tools, game systems and self-hosted infrastructure
+### Hi, I'm ZoniBoy00 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&width=560&lines=Building+Cool+Stuff;Self-hosting+with+purpose;Code.+Play.+Improve." alt="Typing introduction" />
+I build tools, game systems and self-hosted infrastructure from Finland: APIs, Discord bots, game servers and the occasional FiveM script. Small, practical things that work and keep working.
 
-<br>
+- 🔫 **Now building** gzw-data, a free Gray Zone Warfare API with JS and Python clients, a scraper and a tools site
+- 🛡️ **Out now** VoidSentry, a Discord bot that bans self-bots from a trap channel
+- 🏎️ **Preserving** MotorStorm: Pacific Rift with a private server and status bots
+- 🛠️ **Toolbox** TypeScript, Python, Rust, C#, Go, Lua, Docker and Linux
 
-<img src="https://komarev.com/ghpvc/?username=ZoniBoy00&label=Profile%20Views&color=BD93F9&style=flat-square" alt="Profile views" />
+<img src="assets/divider.svg" width="100%" alt="">
 
-</div>
+### Projects
 
----
+<p>
+  <a href="https://github.com/ZoniBoy00/VoidSentry"><img src="assets/card-voidsentry.svg" width="49%" alt="VoidSentry: bans self-bots and hijacked accounts from a trap channel"></a>
+  <a href="https://github.com/ZoniBoy00/Whisper-Chat"><img src="assets/card-whisper.svg" width="49%" alt="Whisper Chat: end-to-end encrypted messenger"></a>
+</p>
 
-<h2 align="center"><img src="https://api.iconify.design/lucide:code-2.svg?color=%23BD93F9" width="22" alt="" /> Tech Stack</h2>
+<p>
+  <a href="https://github.com/ZoniBoy00/VoidSentry"><img alt="VoidSentry stars" src="https://img.shields.io/github/stars/ZoniBoy00/VoidSentry?style=flat-square&label=voidsentry&labelColor=0C0C0D&color=BD93F9"></a>
+  <a href="https://github.com/ZoniBoy00/VoidSentry/commits"><img alt="VoidSentry last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/VoidSentry?style=flat-square&label=updated&labelColor=0C0C0D&color=2B2B30"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ZoniBoy00/Whisper-Chat"><img alt="Whisper Chat stars" src="https://img.shields.io/github/stars/ZoniBoy00/Whisper-Chat?style=flat-square&label=whisper%20chat&labelColor=0C0C0D&color=8BE9FD"></a>
+  <a href="https://github.com/ZoniBoy00/Whisper-Chat/commits"><img alt="Whisper Chat last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/Whisper-Chat?style=flat-square&label=updated&labelColor=0C0C0D&color=2B2B30"></a>
+</p>
 
-<h3 align="center">Languages</h3>
+<p>
+  <a href="https://github.com/ZoniBoy00/MSPR-Server"><img src="assets/card-mspr.svg" width="49%" alt="MSPR-Server: private server for MotorStorm Pacific Rift"></a>
+  <a href="https://github.com/ZoniBoy00/MotorStorm-Status-Bots"><img src="assets/card-motorstorm-bots.svg" width="49%" alt="MotorStorm Status Bots: server monitoring and lobby alerts"></a>
+</p>
 
-<div align="center">
+<p>
+  <a href="https://github.com/ZoniBoy00/MSPR-Server"><img alt="MSPR-Server stars" src="https://img.shields.io/github/stars/ZoniBoy00/MSPR-Server?style=flat-square&label=mspr-server&labelColor=0C0C0D&color=FF79C6"></a>
+  <a href="https://github.com/ZoniBoy00/MSPR-Server/commits"><img alt="MSPR-Server last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/MSPR-Server?style=flat-square&label=updated&labelColor=0C0C0D&color=2B2B30"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/ZoniBoy00/MotorStorm-Status-Bots"><img alt="Status Bots stars" src="https://img.shields.io/github/stars/ZoniBoy00/MotorStorm-Status-Bots?style=flat-square&label=status%20bots&labelColor=0C0C0D&color=50FA7B"></a>
+  <a href="https://github.com/ZoniBoy00/MotorStorm-Status-Bots/commits"><img alt="Status Bots last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/MotorStorm-Status-Bots?style=flat-square&label=updated&labelColor=0C0C0D&color=2B2B30"></a>
+</p>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-BD93F9?style=for-the-badge&logo=javascript&logoColor=282A36)
-![TypeScript](https://img.shields.io/badge/TypeScript-BD93F9?style=for-the-badge&logo=typescript&logoColor=282A36)
-![Python](https://img.shields.io/badge/Python-BD93F9?style=for-the-badge&logo=python&logoColor=282A36)
-![Rust](https://img.shields.io/badge/Rust-BD93F9?style=for-the-badge&logo=rust&logoColor=282A36)
-![Go](https://img.shields.io/badge/Go-BD93F9?style=for-the-badge&logo=go&logoColor=282A36)
-![C#](https://img.shields.io/badge/C%23-BD93F9?style=for-the-badge&logo=csharp&logoColor=282A36)
-![Lua](https://img.shields.io/badge/Lua-BD93F9?style=for-the-badge&logo=lua&logoColor=282A36)
+<a href="https://gzw-data.dev"><img src="assets/card-gzw.svg" width="98.5%" alt="gzw-data: a free Gray Zone Warfare API, in development"></a>
 
-</div>
+<p>
+  <a href="https://github.com/ZoniBoy00/gzw-data"><img alt="gzw-data" src="https://img.shields.io/github/last-commit/ZoniBoy00/gzw-data?style=flat-square&label=gzw-data%20updated&labelColor=0C0C0D&color=BD93F9"></a>
+  <a href="https://github.com/ZoniBoy00/gzw-data-js"><img alt="gzw-data-js" src="https://img.shields.io/badge/gzw--data--js-npm_client-2B2B30?style=flat-square&labelColor=0C0C0D"></a>
+  <a href="https://github.com/ZoniBoy00/gzw-data-py"><img alt="gzw-data-py" src="https://img.shields.io/badge/gzw--data--py-python_client-2B2B30?style=flat-square&labelColor=0C0C0D"></a>
+  <a href="https://github.com/ZoniBoy00/gzw-scraper"><img alt="gzw-scraper" src="https://img.shields.io/badge/gzw--scraper-wiki_pipeline-2B2B30?style=flat-square&labelColor=0C0C0D"></a>
+  <a href="https://gzw-tools.vercel.app"><img alt="gzw-tools" src="https://img.shields.io/badge/gzw--tools-live_site-BD93F9?style=flat-square&labelColor=0C0C0D"></a>
+</p>
 
-<h3 align="center">Backend &amp; Tools</h3>
+<img src="assets/divider.svg" width="100%" alt="">
 
-<div align="center">
-
-![React](https://img.shields.io/badge/React-44475A?style=for-the-badge&logo=react&logoColor=8BE9FD)
-![Node.js](https://img.shields.io/badge/Node.js-44475A?style=for-the-badge&logo=nodedotjs&logoColor=50FA7B)
-![Express](https://img.shields.io/badge/Express-44475A?style=for-the-badge&logo=express&logoColor=F8F8F2)
-![Docker](https://img.shields.io/badge/Docker-44475A?style=for-the-badge&logo=docker&logoColor=8BE9FD)
-![Linux](https://img.shields.io/badge/Linux-44475A?style=for-the-badge&logo=linux&logoColor=F8F8F2)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-44475A?style=for-the-badge&logo=postgresql&logoColor=8BE9FD)
-
-</div>
-
----
-
-<h2 align="center"><img src="https://api.iconify.design/lucide:bar-chart-3.svg?color=%23BD93F9" width="22" alt="" /> GitHub Analytics</h2>
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-pi-eight-54.vercel.app/api?username=ZoniBoy00&show_icons=true&theme=dracula&bg_color=282A36&title_color=BD93F9&text_color=F8F8F2&icon_color=FF79C6&border_color=44475A&count_private=true&include_all_commits=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats-pi-eight-54.vercel.app/api/top-langs/?username=ZoniBoy00&layout=compact&theme=dracula&bg_color=282A36&title_color=BD93F9&text_color=F8F8F2&icon_color=FF79C6&border_color=44475A&langs_count=8&count_private=true&include_all_commits=true&forks=true&hide=html,css" alt="Most used languages" />
-
-</div>
-
-<h2 align="center"><img src="https://api.iconify.design/lucide:activity.svg?color=%23BD93F9" width="22" alt="" /> Activity</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph-five-iota.vercel.app/graph?username=ZoniBoy00&theme=dracula&bg_color=282A36&color=BD93F9&line=FF79C6&point=F8F8F2&area_color=BD93F9&area=true&hide_border=true" alt="GitHub activity graph" width="95%" />
-
-</div>
-
----
-
-<h2 align="center"><img src="https://api.iconify.design/lucide:git-branch.svg?color=%23BD93F9" width="22" alt="" /> Contribution Snake</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ZoniBoy00/ZoniBoy00/output/snake.svg" alt="Contribution snake animation" width="80%" />
-
-</div>
-
----
-
-<div align="center">
-
-**Thanks for visiting!** <img src="https://api.iconify.design/lucide:heart.svg?color=%23FF79C6" width="16" alt="" />
-
-</div>
+<img src="assets/contributions.svg" width="100%" alt="My GitHub contributions in the last year">
