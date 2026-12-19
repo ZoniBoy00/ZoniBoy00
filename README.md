@@ -57,4 +57,13 @@ I build tools, game systems and self-hosted infrastructure from Finland: APIs, D
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+### Stats
+
+<p>
+  <img src="assets/card-stats.svg" width="49%" alt="GitHub stats: repositories, stars, contributions and years on GitHub">
+  <img src="assets/card-languages.svg" width="49%" alt="Most used languages by repository">
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 <img src="assets/contributions.svg" width="100%" alt="My GitHub contributions in the last year">

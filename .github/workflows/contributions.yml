@@ -1,4 +1,4 @@
-name: Update contributions graph
+name: Update profile graphs
 
 on:
   schedule:
@@ -17,10 +17,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: python .github/scripts/contributions.py "${{ github.repository_owner }}" assets/contributions.svg
+      - run: python .github/scripts/stats.py "${{ github.repository_owner }}" assets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contributions.svg
-          git diff --cached --quiet || git commit -m "chore: update contributions graph"
+          git add assets/contributions.svg assets/card-stats.svg assets/card-languages.svg
+          git diff --cached --quiet || git commit -m "chore: update profile graphs"
           git push
