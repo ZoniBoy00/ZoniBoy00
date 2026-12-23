@@ -19,17 +19,25 @@ I build tools, game systems and self-hosted infrastructure from Finland: APIs, D
 
 ### Projects
 
+<a href="https://gzw-data.dev"><img src="assets/card-gzw.svg" width="98.5%" alt="gzw-data: a free Gray Zone Warfare API with JavaScript and Python clients"></a>
+
+<p>
+  <a href="https://github.com/ZoniBoy00/gzw-data"><img alt="gzw-data" src="https://img.shields.io/github/last-commit/ZoniBoy00/gzw-data?style=flat-square&label=gzw-data%20updated&labelColor=0C0C0D&color=BD93F9"></a>
+  <a href="https://www.npmjs.com/package/@zoniboy/gzw-data-client"><img alt="gzw-data JavaScript client on npm" src="https://img.shields.io/npm/v/%40zoniboy%2Fgzw-data-client?style=flat-square&labelColor=0C0C0D&color=2B2B30&label=npm&logo=npm"></a>
+  <a href="https://pypi.org/project/gzw-data/"><img alt="gzw-data Python client on PyPI" src="https://img.shields.io/pypi/v/gzw-data?style=flat-square&labelColor=0C0C0D&color=2B2B30&label=pypi&logo=pypi&logoColor=white"></a>
+  <a href="https://github.com/ZoniBoy00/gzw-scraper"><img alt="gzw-scraper" src="https://img.shields.io/badge/gzw--scraper-wiki_pipeline-2B2B30?style=flat-square&labelColor=0C0C0D"></a>
+  <a href="https://gzw-tools.vercel.app"><img alt="gzw-tools" src="https://img.shields.io/badge/gzw--tools-live_site-BD93F9?style=flat-square&labelColor=0C0C0D"></a>
+</p>
+
 <p>
   <a href="https://github.com/ZoniBoy00/VoidSentry"><img src="assets/card-voidsentry.svg" width="49%" alt="VoidSentry: bans self-bots and hijacked accounts from a trap channel"></a>
   <a href="https://github.com/ZoniBoy00/Whisper-Chat"><img src="assets/card-whisper.svg" width="49%" alt="Whisper Chat: end-to-end encrypted messenger"></a>
 </p>
 
 <p>
-  <a href="https://github.com/ZoniBoy00/VoidSentry"><img alt="VoidSentry stars" src="https://img.shields.io/github/stars/ZoniBoy00/VoidSentry?style=flat-square&label=voidsentry&labelColor=0C0C0D&color=BD93F9"></a>
-  <a href="https://github.com/ZoniBoy00/VoidSentry/commits"><img alt="VoidSentry last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/VoidSentry?style=flat-square&label=updated&labelColor=0C0C0D&color=2B2B30"></a>
+  <a href="https://github.com/ZoniBoy00/VoidSentry/commits"><img alt="VoidSentry last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/VoidSentry?style=flat-square&label=voidsentry%20updated&labelColor=0C0C0D&color=2B2B30"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/ZoniBoy00/Whisper-Chat"><img alt="Whisper Chat stars" src="https://img.shields.io/github/stars/ZoniBoy00/Whisper-Chat?style=flat-square&label=whisper%20chat&labelColor=0C0C0D&color=8BE9FD"></a>
-  <a href="https://github.com/ZoniBoy00/Whisper-Chat/commits"><img alt="Whisper Chat last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/Whisper-Chat?style=flat-square&label=updated&labelColor=0C0C0D&color=2B2B30"></a>
+  <a href="https://github.com/ZoniBoy00/Whisper-Chat/commits"><img alt="Whisper Chat last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/Whisper-Chat?style=flat-square&label=whisper%20chat%20updated&labelColor=0C0C0D&color=2B2B30"></a>
 </p>
 
 <p>
@@ -38,21 +46,9 @@ I build tools, game systems and self-hosted infrastructure from Finland: APIs, D
 </p>
 
 <p>
-  <a href="https://github.com/ZoniBoy00/MSPR-Server"><img alt="MSPR-Server stars" src="https://img.shields.io/github/stars/ZoniBoy00/MSPR-Server?style=flat-square&label=mspr-server&labelColor=0C0C0D&color=FF79C6"></a>
-  <a href="https://github.com/ZoniBoy00/MSPR-Server/commits"><img alt="MSPR-Server last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/MSPR-Server?style=flat-square&label=updated&labelColor=0C0C0D&color=2B2B30"></a>
+  <a href="https://github.com/ZoniBoy00/MSPR-Server/commits"><img alt="MSPR-Server last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/MSPR-Server?style=flat-square&label=mspr-server%20updated&labelColor=0C0C0D&color=2B2B30"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/ZoniBoy00/MotorStorm-Status-Bots"><img alt="Status Bots stars" src="https://img.shields.io/github/stars/ZoniBoy00/MotorStorm-Status-Bots?style=flat-square&label=status%20bots&labelColor=0C0C0D&color=50FA7B"></a>
-  <a href="https://github.com/ZoniBoy00/MotorStorm-Status-Bots/commits"><img alt="Status Bots last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/MotorStorm-Status-Bots?style=flat-square&label=updated&labelColor=0C0C0D&color=2B2B30"></a>
-</p>
-
-<a href="https://gzw-data.dev"><img src="assets/card-gzw.svg" width="98.5%" alt="gzw-data: a free Gray Zone Warfare API, in development"></a>
-
-<p>
-  <a href="https://github.com/ZoniBoy00/gzw-data"><img alt="gzw-data" src="https://img.shields.io/github/last-commit/ZoniBoy00/gzw-data?style=flat-square&label=gzw-data%20updated&labelColor=0C0C0D&color=BD93F9"></a>
-  <a href="https://github.com/ZoniBoy00/gzw-data-js"><img alt="gzw-data-js" src="https://img.shields.io/badge/gzw--data--js-npm_client-2B2B30?style=flat-square&labelColor=0C0C0D"></a>
-  <a href="https://github.com/ZoniBoy00/gzw-data-py"><img alt="gzw-data-py" src="https://img.shields.io/badge/gzw--data--py-python_client-2B2B30?style=flat-square&labelColor=0C0C0D"></a>
-  <a href="https://github.com/ZoniBoy00/gzw-scraper"><img alt="gzw-scraper" src="https://img.shields.io/badge/gzw--scraper-wiki_pipeline-2B2B30?style=flat-square&labelColor=0C0C0D"></a>
-  <a href="https://gzw-tools.vercel.app"><img alt="gzw-tools" src="https://img.shields.io/badge/gzw--tools-live_site-BD93F9?style=flat-square&labelColor=0C0C0D"></a>
+  <a href="https://github.com/ZoniBoy00/MotorStorm-Status-Bots/commits"><img alt="Status Bots last commit" src="https://img.shields.io/github/last-commit/ZoniBoy00/MotorStorm-Status-Bots?style=flat-square&label=status%20bots%20updated&labelColor=0C0C0D&color=2B2B30"></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">

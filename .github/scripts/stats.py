@@ -76,13 +76,13 @@ def frame(uid, ac, title, kicker, body):
 <rect x=".5" y=".5" width="799" height="399" rx="26" fill="none" stroke="{LINE}"/></svg>'''
 
 
-# ---- stats card: 2x2 grid of big numbers
+# ---- stats card: 2x2 grid, label above number so wide fallback fonts cannot overlap
 ac, cells = "#BD93F9", ""
 for i, (v, label) in enumerate(stats):
-    x, y = 48 + (i % 2) * 360, 190 + (i // 2) * 110
+    x, y = 48 + (i % 2) * 360, 164 + (i // 2) * 108
     cells += (f'<g transform="translate({x},{y})"><rect width="328" height="90" rx="16" fill="#fff" fill-opacity=".04" stroke="{ac}" stroke-opacity=".3"/>'
-              f'<text x="24" y="58" {FONT} font-size="46" font-weight="800" fill="{TX}">{escape(v)}</text>'
-              f'<text x="304" y="54" text-anchor="end" {FONT} font-size="17" font-weight="700" letter-spacing="3" fill="{ac}">{escape(label.upper())}</text></g>')
+              f'<text x="24" y="76" {FONT} font-size="42" font-weight="800" fill="{TX}">{escape(v)}</text>'
+              f'<text x="24" y="30" {FONT} font-size="17" font-weight="700" letter-spacing="3" fill="{ac}">{escape(label.upper())}</text></g>')
 open(os.path.join(out, "card-stats.svg"), "w", encoding="utf-8").write(frame("st", ac, "GitHub stats", "Numbers", cells))
 
 # ---- languages card: bars by number of repos per primary language
