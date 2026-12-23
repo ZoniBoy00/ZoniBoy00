@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://gzw-data.dev"><img alt="gzw-data.dev" src="https://img.shields.io/badge/gzw--data.dev-0C0C0D?style=for-the-badge&logo=vercel&logoColor=BD93F9"></a>
-  <a href="https://github.com/ZoniBoy00?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/repositories-57-BD93F9?style=for-the-badge&labelColor=0C0C0D&logo=github&logoColor=white"></a>
+  <a href="https://github.com/ZoniBoy00?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/repositories-0C0C0D?style=for-the-badge&logo=github&logoColor=BD93F9"></a>
   <a href="https://buymeacoffee.com/zoniboy00"><img alt="Buy me a coffee" src="https://img.shields.io/badge/buy_me_a_coffee-BD93F9?style=for-the-badge&labelColor=0C0C0D&logo=buymeacoffee&logoColor=white"></a>
 </p>
 
@@ -13,13 +13,13 @@ I build tools, game systems and self-hosted infrastructure from Finland: APIs, D
 - 🔫 **Now building** gzw-data, a free Gray Zone Warfare API with JS and Python clients, a scraper and a tools site
 - 🛡️ **Out now** VoidSentry, a Discord bot that bans self-bots from a trap channel
 - 🏎️ **Preserving** MotorStorm: Pacific Rift with a private server and status bots
-- 🛠️ **Toolbox** TypeScript, Python, Rust, C#, Go, Lua, Docker and Linux
+- 🛠️ **Toolbox** TypeScript, JavaScript, Python, Rust, C#, Lua, Docker and Linux
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ### Projects
 
-<a href="https://gzw-data.dev"><img src="assets/card-gzw.svg" width="98.5%" alt="gzw-data: a free Gray Zone Warfare API with JavaScript and Python clients"></a>
+<a href="https://gzw-data.dev"><picture><source media="(max-width: 767px)" srcset="assets/card-gzw-mobile.svg"><img src="assets/card-gzw.svg" width="98.5%" alt="gzw-data: a free Gray Zone Warfare API with JavaScript and Python clients"></picture></a>
 
 <p>
   <a href="https://github.com/ZoniBoy00/gzw-data"><img alt="gzw-data" src="https://img.shields.io/github/last-commit/ZoniBoy00/gzw-data?style=flat-square&label=gzw-data%20updated&labelColor=0C0C0D&color=BD93F9"></a>
@@ -30,8 +30,8 @@ I build tools, game systems and self-hosted infrastructure from Finland: APIs, D
 </p>
 
 <p>
-  <a href="https://github.com/ZoniBoy00/VoidSentry"><img src="assets/card-voidsentry.svg" width="49%" alt="VoidSentry: bans self-bots and hijacked accounts from a trap channel"></a>
-  <a href="https://github.com/ZoniBoy00/Whisper-Chat"><img src="assets/card-whisper.svg" width="49%" alt="Whisper Chat: end-to-end encrypted messenger"></a>
+  <a href="https://github.com/ZoniBoy00/VoidSentry"><img src="assets/card-voidsentry.svg" width="415" alt="VoidSentry: bans self-bots and hijacked accounts from a trap channel"></a>
+  <a href="https://github.com/ZoniBoy00/Whisper-Chat"><img src="assets/card-whisper.svg" width="415" alt="Whisper Chat: end-to-end encrypted messenger"></a>
 </p>
 
 <p>
@@ -41,8 +41,8 @@ I build tools, game systems and self-hosted infrastructure from Finland: APIs, D
 </p>
 
 <p>
-  <a href="https://github.com/ZoniBoy00/MSPR-Server"><img src="assets/card-mspr.svg" width="49%" alt="MSPR-Server: private server for MotorStorm Pacific Rift"></a>
-  <a href="https://github.com/ZoniBoy00/MotorStorm-Status-Bots"><img src="assets/card-motorstorm-bots.svg" width="49%" alt="MotorStorm Status Bots: server monitoring and lobby alerts"></a>
+  <a href="https://github.com/ZoniBoy00/MSPR-Server"><img src="assets/card-mspr.svg" width="415" alt="MSPR-Server: private server for MotorStorm Pacific Rift"></a>
+  <a href="https://github.com/ZoniBoy00/MotorStorm-Status-Bots"><img src="assets/card-motorstorm-bots.svg" width="415" alt="MotorStorm Status Bots: server monitoring and lobby alerts"></a>
 </p>
 
 <p>
@@ -56,8 +56,8 @@ I build tools, game systems and self-hosted infrastructure from Finland: APIs, D
 ### Stats
 
 <p>
-  <img src="assets/card-stats.svg" width="49%" alt="GitHub stats: repositories, stars, contributions and years on GitHub">
-  <img src="assets/card-languages.svg" width="49%" alt="Most used languages by repository">
+  <img src="assets/card-stats.svg" width="415" alt="GitHub stats: repositories, stars, contributions and years on GitHub">
+  <img src="assets/card-languages.svg" width="415" alt="Most used languages by repository">
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">

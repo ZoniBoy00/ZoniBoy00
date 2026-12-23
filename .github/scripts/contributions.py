@@ -55,6 +55,7 @@ text{{font-family:Bahnschrift,'DIN Alternate','Barlow Semi Condensed','Segoe UI'
 .h{{fill:{TX};font-size:38px;font-weight:700;letter-spacing:3px}}
 .u{{fill:{MUT};font-size:17px;font-weight:700;letter-spacing:2px}}
 .in{{animation:fi 1.4s ease-out both}}@keyframes fi{{from{{opacity:0}}to{{opacity:1}}}}
+@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}.sweep{{display:none}}}}
 </style>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151517"/><stop offset="1" stop-color="{BG}"/></linearGradient>
 <linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-220" y1="0" x2="0" y2="0"><stop offset="0" stop-color="{AC}" stop-opacity="0"/><stop offset=".8" stop-color="{AC}" stop-opacity=".25"/><stop offset=".93" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
@@ -69,7 +70,7 @@ text{{font-family:Bahnschrift,'DIN Alternate','Barlow Semi Condensed','Segoe UI'
 <text x="46" y="98" class="h">{total} CONTRIBUTIONS <tspan class="u">IN THE LAST YEAR</tspan></text>
 {month_txt}
 <g class="in" transform="skewX(-{SKEW}) translate({0.2309 * shear} 0)">{"".join(rects)}</g>
-<rect clip-path="url(#grid)" x="0" y="0" width="{W}" height="{H}" fill="url(#sweep)"/>
+<rect class="sweep" clip-path="url(#grid)" x="0" y="0" width="{W}" height="{H}" fill="url(#sweep)"/>
 <text x="{W - 340}" y="{H - 24}" class="u" text-anchor="end">LESS</text>{legend}<text x="{W - 160}" y="{H - 24}" class="u">MORE</text>
 </svg>'''
 open(out, "w", encoding="utf-8").write(svg)

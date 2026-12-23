@@ -9,7 +9,7 @@
 .r1{animation:rs 1s .1s ease-out both}.r2{animation:rs 1s .35s ease-out both}.r3{animation:rs 1s .6s ease-out both}
 @keyframes rs{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .pulse{animation:pl 3.2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
-</style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sw{display:none}}</style>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B1626"/><stop offset=".55" stop-color="#121217"/><stop offset="1" stop-color="#0C0C0D"/></linearGradient>
 <linearGradient id="word" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#F3EBFF"/><stop offset=".8" stop-color="#D2B4FF"/><stop offset="1" stop-color="#BD93F9"/></linearGradient>
 <radialGradient id="g1"><stop offset="0" stop-color="#BD93F9" stop-opacity=".5"/><stop offset="1" stop-color="#BD93F9" stop-opacity="0"/></radialGradient>

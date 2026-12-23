@@ -2,6 +2,7 @@
 <defs><filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.06"/></feComponentTransfer></filter><style>
 .f{animation:fl 9s ease-in-out infinite}@keyframes fl{0%,100%{transform:translate(0,0)}50%{transform:translate(-22px,16px)}}
 .bar{transform-box:fill-box;transform-origin:left;animation:gr 1.4s cubic-bezier(.2,.8,.2,1) both}@keyframes gr{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <linearGradient id="stbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151517"/><stop offset="1" stop-color="#0C0C0D"/></linearGradient>
 <radialGradient id="stg"><stop offset="0" stop-color="#BD93F9" stop-opacity=".42"/><stop offset=".5" stop-color="#BD93F9" stop-opacity=".14"/><stop offset="1" stop-color="#BD93F9" stop-opacity="0"/></radialGradient>
